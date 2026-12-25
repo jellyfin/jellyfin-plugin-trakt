@@ -444,8 +444,9 @@ public class ServerMediator : IHostedService, IDisposable
                 }
                 else
                 {
-                    var progressPercent = video.RunTimeTicks.HasValue && video.RunTimeTicks != 0 ?
-                        (float)(playbackStoppedEventArgs.PlaybackPositionTicks ?? 0) / video.RunTimeTicks.Value * 100.0f : 0.0f;
+                    var progressPercent = video.RunTimeTicks.HasValue && video.RunTimeTicks != 0
+                        ? (float)(playbackStoppedEventArgs.PlaybackPositionTicks ?? 0) / video.RunTimeTicks.Value * 100.0f
+                        : 0.0f;
 
                     _logger.LogDebug("User {User} didn't watch item {Item} until the end. Not scrobbling but pausing playback at current playback position.", user.Username, playbackStoppedEventArgs.Item.Name);
 
