@@ -8,7 +8,7 @@ on:
 
 jobs:
   call:
-    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/publish.yaml@9b367ad7b96c2a5e0ce27675815bc9755ae0a971 # master
+    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/publish.yaml@4d89f036dcab06d3436423c920e43429f8dd0bef # master
     with:
       version: ${{ github.event.release.tag_name }}
       is-unstable: ${{ github.event.release.prerelease }}
